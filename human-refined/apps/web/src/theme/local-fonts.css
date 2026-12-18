@@ -1,0 +1,32 @@
+/* A UI-only family keeps editor typography separate from authored text fonts. */
+@font-face {
+  font-family: "DesignFlow UI Inter";
+  src: url("../../../../packages/fonts/inter/Inter[opsz,wght].ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DesignFlow UI Inter";
+  src: url("../../../../packages/fonts/inter/Inter-Italic[opsz,wght].ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DesignFlow Sans";
+  src: url("../../../../packages/fonts/LiberationSans-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DesignFlow Sans";
+  src: url("../../../../packages/fonts/LiberationSans-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

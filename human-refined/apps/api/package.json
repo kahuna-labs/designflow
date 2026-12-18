@@ -1,0 +1,30 @@
+{
+  "name": "@designflow/api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-build-assets.mjs",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "check:worker": "node --check src/export-worker/export-worker.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "11.0.2",
+    "@fastify/multipart": "9.0.3",
+    "@open-pencil/fig": "0.18.0",
+    "@open-pencil/kiwi": "0.18.0",
+    "@resvg/resvg-js": "2.6.2",
+    "argon2": "0.41.1",
+    "better-sqlite3": "11.8.1",
+    "fastify": "5.2.1",
+    "fflate": "0.8.2",
+    "paper": "0.12.18",
+    "pdfkit": "0.16.0",
+    "sharp": "0.33.5",
+    "svg-to-pdfkit": "0.1.8",
+    "zod": "3.24.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "7.6.12"
+  }
+}

@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "DesignFlow Sans";
+  src: url("../../../../packages/fonts/LiberationSans-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DesignFlow Sans";
+  src: url("../../../../packages/fonts/LiberationSans-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

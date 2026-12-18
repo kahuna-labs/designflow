@@ -1,0 +1,46 @@
+{
+  "name": "designflow",
+  "private": true,
+  "packageManager": "npm@10.9.2",
+  "engines": {
+    "node": "22.13.1",
+    "npm": "10.9.2"
+  },
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "build:api": "npm run build --workspace @designflow/api",
+    "check:web": "npm run check --workspace @designflow/web",
+    "check:api": "npm run check --workspace @designflow/api",
+    "build:web": "npm run build --workspace @designflow/web",
+    "start:api": "node --env-file=apps/api/.env .build/api/apps/api/src/server.js",
+    "test:va-001": "node --test tests/va-001-api-process.test.mjs",
+    "test:va-002": "node --test tests/va-002-api-bootstrap.test.mjs",
+    "test:va-006-export-owner": "node --test tests/va-006-export-owner.test.mjs",
+    "check": "npm run check:web && npm run check:api",
+    "check:worker": "npm run check:worker --workspace @designflow/api",
+    "test:uc-7": "node --test tests/uc-7-create-document-from-blank-or-template-startup.test.mjs",
+    "test:uc-5": "node --experimental-websocket --test tests/uc-5-canvas-view-and-guides.browser.test.mjs",
+    "test:uc-10": "node --test tests/uc-10-vector-edit-geometry.test.mjs",
+    "test:uc-19": "node --test tests/uc-19-layer-hierarchy.test.mjs",
+    "test:uc-6": "node tests/run-uc-6-prototype-tests.mjs",
+    "test:uc-20": "node tests/run-uc-20-presentation-tests.mjs",
+    "lint:web": "eslint apps/web/src packages",
+    "lint:api": "eslint apps/api/src packages",
+    "lint:worker": "eslint apps/api/src/export-worker packages"
+  },
+  "dependencies": {
+    "fontkit": "2.0.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/fontkit": "2.0.9",
+    "@types/node": "22.13.4",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "typescript": "5.7.3",
+    "typescript-eslint": "8.75.0"
+  }
+}

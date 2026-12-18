@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "types": ["vite/client"]
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "../../packages/**/*.ts",
+    "../../tests/uc-14-inspection.browser.tsx",
+    "../../tests/uc-15-manage-document-pages.browser.tsx",
+    "../../tests/uc-5-canvas-view-and-guides.browser.tsx",
+    "../../tests/uc-8-reusable-component-variants.browser.tsx",
+    "../../tests/uc-21-responsive-layout.browser.tsx",
+    "../../tests/uc-21-responsive-layout.test.mts",
+    "../../tests/uc-23-component-instances-and-overrides.browser.tsx",
+    "../../tests/uc-24-leave-editor-without-losing-unsaved-work-startup.browser.tsx",
+    "../../tests/uc-1-account-registration-startup.browser.tsx",
+    "../../tests/uc-12-portable-package-export-startup.browser.tsx",
+    "../../tests/uc-3-account-sign-out-startup.browser.tsx",
+    "../../tests/uc-4-browse-and-open-documents-startup.browser.tsx",
+    "../../tests/uc-7-create-document-from-blank-or-template-startup.browser.tsx",
+    "../../tests/uc-20-present-interactive-prototype.test.ts",
+    "../../tests/uc-11-export-design-artifacts-startup.browser.tsx",
+    "vite.config.ts"
+  ]
+}

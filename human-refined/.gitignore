@@ -1,0 +1,4 @@
+node_modules/
+.build/
+apps/web/dist/
+apps/api/dist/
